@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dima: habits and tasks that never start you over</title>
+<meta name="description" content="A kind habit and task app with a progress library, coming to Android. First 1,000 get Premium free for life, later members 1 year.">
+<meta name="theme-color" content="#127353">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dima: habits and tasks that never start you over">
+<meta property="og:description" content="A kind habit and task app with a progress library, coming to Android. First 1,000 get Premium free for life, later members 1 year.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/js.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/icon.svg" width="36" height="36" alt="">Dima<small>by Altio</small></a>
+  <nav aria-label="Main"><a href="#difference">Why Dima</a><a href="#inside">The app</a><a href="#offer">Founding offer</a><a href="#faq">FAQ</a><a class="btn small" href="#join">Join the list</a>
+  </nav>
+</div></header>
+<main id="main">
+
+<div class="hero"><div class="wrap">
+  <div>
+    <div class="eyebrow"><i></i>Coming soon to Android, by Altio</div>
+    <h1>The habit app that <em class="hl">never</em> starts you over.</h1>
+    <p class="lead">Could not do it? Here is another time, no shame. Habits and tasks, with a small tortoise on your side.</p>
+    <div class="gift"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffc23d" d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/></svg><div><b>First 1,000: Premium free for life. After that: 1 year.</b></div></div>
+    <form class="join" id="join" method="post" action="/api/subscribe" novalidate>
+  <label class="f" for="join-email">Your email</label>
+  <input id="join-email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="120" required>
+  <div class="trap" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+  <label class="check"><input type="checkbox" name="agree"><span>I am 16+, accept the <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>, want launch emails, and agree my details may be processed abroad.</span></label>
+  <p class="err" role="alert"></p>
+  <button class="btn wide" type="submit">Claim my free Premium</button>
+  <p class="fine">No payment. No card. Leave whenever you like.</p>
+  <noscript><p class="fine">Please turn on JavaScript to join the list.</p></noscript>
+</form>
+  </div>
+  <div class="stage">
+    <div class="device">
+      <div class="day">Try it now</div><h3>Today</h3>
+      <div class="buddy"><div class="art" data-art="wave"></div><div class="say" aria-live="polite">Tap a circle. I will wait.</div></div>
+      <button class="habit pulse" type="button" aria-pressed="false"><span class="ic" style="background:#cfe6ff" aria-hidden="true">💧</span><span><b>Drink water</b><small>One glass</small></span><span class="tick" aria-hidden="true">✓</span></button>
+      <button class="habit " type="button" aria-pressed="false"><span class="ic" style="background:#cdeedc" aria-hidden="true">🚶</span><span><b>Walk</b><small>Even five minutes</small></span><span class="tick" aria-hidden="true">✓</span></button>
+      <button class="habit " type="button" aria-pressed="false"><span class="ic" style="background:#ffdccf" aria-hidden="true">📖</span><span><b>Read</b><small>One page counts</small></span><span class="tick" aria-hidden="true">✓</span></button>
+      <div class="meter" aria-hidden="true"><i></i></div>
+    </div>
+    <p class="try">That small win is the whole idea.</p>
+  </div>
+</div></div>
+
+<section class="dark" id="difference"><div class="wrap">
+  <div class="head center reveal"><div class="eyebrow">See the difference</div><h2>One bad day should not erase a good month.</h2><p class="lead">A month of showing up, then 14 more days. Tap any of those days to miss it and compare.</p></div>
+  <div class="reveal">
+    <div class="days" role="group" aria-label="The next 14 days"></div>
+    <p style="text-align:center;margin-top:16px"><button class="btn sun small" type="button" id="miss">Miss day 12</button></p>
+    <div class="compare" aria-live="polite">
+      <div class="panel lose"><h3>A streak counter</h3><div class="num" id="streak">44</div><p class="muted">days in a row. One miss sends it back to zero.</p></div>
+      <div class="panel win"><h3>Dima</h3><div class="num" id="total">44</div><p class="muted">days you showed up. A miss never takes back the days you did.</p></div>
+    </div>
+    <p class="note" style="text-align:center">Dima judges the week, not the day. Its streak counts weeks where you reached your goals, so one missed day need not break it.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head center reveal"><div class="eyebrow">What we believe</div><h2>Consistency beats <em class="hl">intensity</em>.</h2></div>
+  <div class="beliefs">
+    <article class="belief reveal"><div class="art" data-art="idle"></div><h3>Small is enough</h3><p>Two minutes count. One page counts. A small step you repeat beats a big plan you drop.</p></article>
+    <article class="belief reveal"><div class="art" data-art="comfort"></div><h3>No guilt, ever</h3><p>No broken-streak alarms, no sad faces to pull you back. Life gets busy. That is allowed.</p></article>
+    <article class="belief reveal"><div class="art" data-art="proud"></div><h3>Look at the long view</h3><p>Look back over months, not only today. The days you showed up keep adding up.</p></article>
+  </div>
+  <div class="science reveal">
+    <div class="big">18 to 254</div>
+    <div><h3>days for a new habit to feel automatic</h3><p>That is the range found in a study that followed daily habits for 12 weeks (82 people gave enough data; the longer times are estimates from their curves). Missing one chance did not materially affect the process. <a href="https://doi.org/10.1002/ejsp.674" rel="noopener" target="_blank">Lally and others, 2010</a>. The study is not about Dima.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="inside"><div class="wrap">
+  <div class="head center reveal"><div class="eyebrow">Inside the app</div><h2>Calm, quick, and on your side.</h2><p class="lead">These are screens from our design. We are building the app now, and it may differ. Some features arrive after the first version.</p></div>
+  <div class="row">
+  <div class="reveal"><div class="eyebrow">Today</div><h2>One calm list for your day.</h2><p class="lead" style="margin-top:14px">Habits and tasks together. Tick them, count glasses of water or start a timer.</p><ul class="ticks"><li>Habits: every day, some days or a few times a week</li><li>Tasks: one day and time</li><li>A week view where missed days stay grey, never red</li></ul></div>
+  <div class="shot reveal"><img src="assets/today-780.webp" srcset="assets/today-390.webp 390w, assets/today-780.webp 780w" sizes="(max-width:900px) 70vw, 280px" width="390" height="844" loading="lazy" decoding="async" alt="Today screen with habits and tasks"></div>
+</div>
+  <div class="row">
+  <div class="reveal"><div class="eyebrow">Not now?</div><h2>Here is another time.</h2><p class="lead" style="margin-top:14px">When something does not happen, Dima offers three ways forward. You choose.</p><ul class="ticks"><li>Move it to a free time in your calendar</li><li>Make it smaller, or skip it</li><li>Nothing is added without your yes</li></ul></div>
+  <div class="shot reveal"><img src="assets/move-780.webp" srcset="assets/move-390.webp 390w, assets/move-780.webp 780w" sizes="(max-width:900px) 70vw, 280px" width="390" height="844" loading="lazy" decoding="async" alt="Sheet offering to move, shrink or skip a task"></div>
+</div>
+  <div class="row">
+  <div class="reveal"><div class="eyebrow">Library</div><h2>Finish what you started.</h2><p class="lead" style="margin-top:14px">Books, TV shows, games and courses, each with its own progress.</p><ul class="ticks"><li>Log pages, episodes, hours or lessons</li><li>See about when you will finish a book</li><li>A shelf of everything you finished</li></ul></div>
+  <div class="shot reveal"><img src="assets/library-780.webp" srcset="assets/library-390.webp 390w, assets/library-780.webp 780w" sizes="(max-width:900px) 70vw, 280px" width="390" height="844" loading="lazy" decoding="async" alt="Library with a book, a show, a game and a course in progress"></div>
+</div>
+  <div class="row">
+  <div class="reveal"><div class="eyebrow">Progress</div><h2>It only adds up.</h2><p class="lead" style="margin-top:14px">Every day you showed up is there to see.</p><ul class="ticks"><li>Days you showed up never go down</li><li>Levels, badges and a weekly streak</li><li>Tick a past day you forgot, up to a week back</li></ul></div>
+  <div class="shot reveal"><img src="assets/progress-780.webp" srcset="assets/progress-390.webp 390w, assets/progress-780.webp 780w" sizes="(max-width:900px) 70vw, 280px" width="390" height="844" loading="lazy" decoding="async" alt="Progress screen showing the days you showed up"></div>
+</div>
+  <div class="row">
+  <div class="reveal"><div class="eyebrow">Coming back</div><h2>A welcome, not a lecture.</h2><p class="lead" style="margin-top:14px">Been away? Dima shows what you kept and offers an easier start.</p><ul class="ticks"><li>No list of things you missed</li><li>One small thing a day, if you want</li><li>Pause everything for travel or illness</li></ul></div>
+  <div class="shot reveal"><img src="assets/back-780.webp" srcset="assets/back-390.webp 390w, assets/back-780.webp 780w" sizes="(max-width:900px) 70vw, 280px" width="390" height="844" loading="lazy" decoding="async" alt="Welcome back screen showing that past days are kept"></div>
+</div>
+  <div class="chips reveal"><span>Gentle reminders</span><span>Cheeky or gentle voice</span><span>Your data stays on your phone</span><span>Backup file</span><span>Light and dark</span><span>No password</span></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head center reveal"><div class="eyebrow">How joining works</div><h2>Three small steps.</h2></div>
+  <div class="steps">
+    <div class="step reveal"><h3>Join the list</h3><p>Leave your email. No payment details.</p></div>
+    <div class="step reveal"><h3>Wait comfortably</h3><p>We build. We write when there is real news.</p></div>
+    <div class="step reveal"><h3>Start walking</h3><p>Use the same email when Dima is ready and Premium is yours.</p></div>
+  </div>
+</div></section>
+
+<section id="offer" style="padding-top:20px"><div class="wrap">
+  <div class="offer reveal">
+    <div><h2>First 1,000 keep it for life.</h2><p class="lead" style="margin:16px 0 28px">You believe in Dima before it exists. Premium is our thank you.</p><a class="btn sun" href="#join-last">Claim my founding place</a></div>
+    <div class="ticket"><div class="tag">First 1,000 members</div><div class="price">Premium<br>free for life</div><p>For the first 1,000 people to join the list.</p>
+      <ul><li>Every premium feature</li><li>Future premium features too</li><li>No card, no renewal</li></ul>
+      <p style="font-size:14px;margin-top:12px"><b>After the first 1,000:</b> 1 year of Premium free, if you join before launch.</p>
+      <p style="font-size:13px;margin-top:12px"><a href="terms.html#founding" style="color:#0f6e50">Read the conditions</a></p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap story">
+  <div class="arabic reveal" lang="ar" dir="rtl">ديما</div>
+  <div class="reveal"><div class="eyebrow">The name</div><h2><em class="hl">Dima</em> means “always”.</h2><p class="lead" style="margin-top:16px">In Moroccan Arabic, <span lang="ar" dir="rtl">ديما</span> is “always”. Not perfectly. Not every single time. Just always coming back. That is why our friend is a tortoise: slow, steady and still walking.</p></div>
+</div></section>
+
+<section class="alt" id="faq"><div class="wrap">
+  <div class="head center reveal"><div class="eyebrow">Questions</div><h2>Good to know before you join.</h2></div>
+  <div class="faq"><details><summary>When does Dima launch?</summary><p>We are building it now and have not set a date. We would rather tell you when it is ready than promise a day and miss it. Everyone on the list gets an email.</p></details>
+<details><summary>What exactly do founding members get?</summary><p>Free Dima Premium in the mobile app. The first 1,000 people to join the list get it for life. Everyone who joins after them, before launch, gets 1 year. The full conditions are in the <a href="terms.html#founding">founding offer</a>.</p></details>
+<details><summary>How do I secure my place?</summary><p>Leave your email on this page and tick the box. That is all.</p></details>
+<details><summary>Will Dima be free for everyone else?</summary><p>The first version is planned to be free, without ads. A paid Premium may come later. Founding members pay nothing for life (first 1,000) or for their free year.</p></details>
+<details><summary>Which phones will it work on?</summary><p>Android first. There is no iPhone version yet and no date for one.</p></details>
+<details><summary>Do I need an account to use the app?</summary><p>No password and no online account. The app asks your name, and an email if you want, and keeps them on your phone. To claim founding Premium you use the email you registered here.</p></details>
+<details><summary>Where does my app data live?</summary><p>On your phone. You can save a backup file and restore it on a new one.</p></details>
+<details><summary>What do you do with my email?</summary><p>We use it to tell you about the launch and to recognise your founding place. We do not sell it and we do not use it for third-party adverts. See the <a href="privacy.html">Privacy Policy</a>.</p></details>
+<details><summary>Can I leave the list?</summary><p>Yes, at any time. See <a href="privacy.html#remove">how to remove your data</a>. Leaving also gives up your founding place.</p></details>
+<details><summary>How do I know if I am in the first 1,000?</summary><p>Places are counted in the order people join. We tell you which offer you have when we write about the launch.</p></details>
+<details><summary>What happens after a free year?</summary><p>Nothing is charged. We never ask for a card on this list. You choose whether to pay for Premium or carry on with the free version.</p></details></div>
+</div></section>
+
+<section class="final"><div class="wrap">
+  <div class="walker reveal" data-art="cheer"></div>
+  <div class="reveal"><h2>Your first small step is an email.</h2><p class="lead" style="margin:14px auto 0">Premium free for life for the first 1,000. One year free after that.</p></div>
+  <form class="join" id="join-last" method="post" action="/api/subscribe" novalidate>
+  <label class="f" for="join-last-email">Your email</label>
+  <input id="join-last-email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="120" required>
+  <div class="trap" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+  <label class="check"><input type="checkbox" name="agree"><span>I am 16+, accept the <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>, want launch emails, and agree my details may be processed abroad.</span></label>
+  <p class="err" role="alert"></p>
+  <button class="btn wide" type="submit">Claim my free Premium</button>
+  <p class="fine">No payment. No card. Leave whenever you like.</p>
+  <noscript><p class="fine">Please turn on JavaScript to join the list.</p></noscript>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap cols">
+  <div><a class="brand" href="index.html"><img src="assets/icon.svg" width="36" height="36" alt="">Dima</a>
+    <p>Keep going, gently.</p>
+    <p>&copy; 2026 <a href="https://altioagency.com" target="_blank" rel="noopener">Altio</a>. Dima is an Altio product.</p></div>
+  <nav aria-label="Legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms and founding offer</a><a href="privacy.html#remove">Remove my data</a><a href="privacy.html#cookies">Cookies</a></nav>
+</div></footer>
+<div class="dock"><a class="btn wide" href="#join-last">Claim my free Premium</a></div>
+<script src="assets/art.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
